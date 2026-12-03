@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:58:47+00:00",
+ "generated_at": "2026-12-03T14:21:47+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -6858,7 +6858,7 @@
   },
   {
    "n": "NCT04442295",
-   "t": "An Open-Label Study to Investigate the Safety of Single and Multiple Ascending Doses in Children and Adolescents With Dravet Syndrome",
+   "t": "Open-Label Study to Investigate the Safety of Zorevunersen in Children and Adolescents With Dravet Syndrome",
    "m": "ASO",
    "p": "Phase 1/Phase 2",
    "s": "Completed",
@@ -6868,8 +6868,8 @@
     "Dravet Syndrome"
    ],
    "iv": [
-    "STK-001 - Single Ascending Doses",
-    "STK-001 - Multiple Ascending Doses"
+    "Zorevunersen - Single Ascending Doses",
+    "Zorevunersen - Multiple Ascending Doses"
    ],
    "co": [
     "United States"
