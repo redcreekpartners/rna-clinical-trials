@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:21:47+00:00",
+ "generated_at": "2026-12-04T20:13:52+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -19,6 +19,26 @@
    ],
    "co": [
     "Germany"
+   ]
+  },
+  {
+   "n": "NCT07757802",
+   "t": "Phase 1 Study of CH505 HIV Vaccine Nanoparticles and mRNA Boosters in Healthy Adults",
+   "m": "mRNA",
+   "p": "Phase 1",
+   "s": "Not Yet Recruiting",
+   "d": "2027-03-09",
+   "sp": "National Institute of Allergy and Infectious Diseases (NIAID)",
+   "c": [
+    "HIV"
+   ],
+   "iv": [
+    "DV901-NP",
+    "DV902-NP",
+    "CH505 TF mRNA-gp160"
+   ],
+   "co": [
+    "United States"
    ]
   },
   {
@@ -79,26 +99,6 @@
     "ALN-CIDEB"
    ],
    "co": []
-  },
-  {
-   "n": "NCT07757802",
-   "t": "Phase 1 Study of CH505 HIV Vaccine Nanoparticles and mRNA Boosters in Healthy Adults",
-   "m": "mRNA",
-   "p": "Phase 1",
-   "s": "Recruiting",
-   "d": "2026-12-01",
-   "sp": "National Institute of Allergy and Infectious Diseases (NIAID)",
-   "c": [
-    "HIV"
-   ],
-   "iv": [
-    "DV901-NP",
-    "DV902-NP",
-    "CH505 TF mRNA-gp160"
-   ],
-   "co": [
-    "United States"
-   ]
   },
   {
    "n": "NCT07703462",
