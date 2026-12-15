@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:09:23+00:00",
+ "generated_at": "2026-12-15T09:21:29+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -55,6 +55,22 @@
    "iv": [
     "circFAM53B mRNA vaccine",
     "toripalimab"
+   ],
+   "co": []
+  },
+  {
+   "n": "NCT07993401",
+   "t": "A Study to Evaluate the Safety and Efficacy of BEAM-304 in Patients With Phenylketonuria (PKU)",
+   "m": "CRISPR RNA",
+   "p": "Phase 1/Phase 2",
+   "s": "Not Yet Recruiting",
+   "d": "2027-01-07",
+   "sp": "Beam Therapeutics Inc.",
+   "c": [
+    "Phenylketonuria (PKU)"
+   ],
+   "iv": [
+    "BEAM-304A"
    ],
    "co": []
   },
