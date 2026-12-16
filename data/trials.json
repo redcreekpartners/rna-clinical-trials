@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:30:02+00:00",
+ "generated_at": "2026-12-16T20:41:57+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -325,6 +325,8 @@
     "Comparator 2"
    ],
    "co": [
+    "Belgium",
+    "Germany",
     "United States"
    ]
   },
@@ -470,6 +472,12 @@
     "Licensed Influenza Vaccine"
    ],
    "co": [
+    "Belgium",
+    "Canada",
+    "Finland",
+    "Germany",
+    "Puerto Rico",
+    "Spain",
     "United States"
    ]
   },
