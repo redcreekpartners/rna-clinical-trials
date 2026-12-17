@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:41:57+00:00",
+ "generated_at": "2026-12-17T17:33:12+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -3093,7 +3093,7 @@
    "t": "A First In Human (FIH) Study to Learn if Different Doses of ALN-ANG3 Are Safe and Well Tolerated in Healthy Adults",
    "m": "siRNA",
    "p": "Phase 1",
-   "s": "Active Not Recruiting",
+   "s": "Completed",
    "d": "2024-06-27",
    "sp": "Regeneron Pharmaceuticals",
    "c": [
@@ -4743,7 +4743,7 @@
    "t": "A Trial to Learn if ALN-PNP is Safe and Well Tolerated in Healthy Adults and Adult Participants With Metabolic Dysfunction-Associated Steatotic Liver Disease (MASLD)",
    "m": "siRNA",
    "p": "Phase 1/Phase 2",
-   "s": "Recruiting",
+   "s": "Active Not Recruiting",
    "d": "2022-12-27",
    "sp": "Regeneron Pharmaceuticals",
    "c": [
