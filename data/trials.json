@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:16:45+00:00",
+ "generated_at": "2026-12-22T18:39:44+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -1739,7 +1739,7 @@
    "t": "STOP-HAE: A Phase 3 Study of ADX-324 in HAE",
    "m": "siRNA",
    "p": "Phase 3",
-   "s": "Recruiting",
+   "s": "Active Not Recruiting",
    "d": "2025-08-28",
    "sp": "ADARx Pharmaceuticals, Inc.",
    "c": [
@@ -2104,7 +2104,7 @@
    "p": "Phase 1/Phase 2",
    "s": "Recruiting",
    "d": "2025-06-01",
-   "sp": "AMERICAN ORGAN TRANSPLANT AND CANCER RESEARCH INSTITUTE LLC",
+   "sp": "American Organ Transplant and Cancer Research Institute LLC",
    "c": [
     "End-Stage Renal Disease",
     "End Stage Renal Disease on Dialysis"
@@ -2124,7 +2124,7 @@
    "p": "Phase 1/Phase 2",
    "s": "Recruiting",
    "d": "2025-06-01",
-   "sp": "AMERICAN ORGAN TRANSPLANT AND CANCER RESEARCH INSTITUTE LLC",
+   "sp": "American Organ Transplant and Cancer Research Institute LLC",
    "c": [
     "Liver Diseases",
     "Liver Cancer"
