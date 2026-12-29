@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:55:18+00:00",
+ "generated_at": "2026-12-29T19:32:21+00:00",
  "source": "ClinicalTrials.gov API v2",
  "records": [
   {
@@ -6273,7 +6273,7 @@
    "t": "Study to Assess the Safety and Efficacy of Viltolarsen in Ambulant Boys With DMD (RACER53-X)",
    "m": "ASO",
    "p": "Phase 3",
-   "s": "Active Not Recruiting",
+   "s": "Completed",
    "d": "2021-04-13",
    "sp": "NS Pharma, Inc.",
    "c": [
